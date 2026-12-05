@@ -1,6 +1,6 @@
 # Mi primera practica con git
 
-Estoy aprendiendo control de versiones.
+Estoy aprendiendo Git y GitHub en la rama principal
 
 ## Tecnologias que estoy aprendiendo
 
