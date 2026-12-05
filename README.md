@@ -1,6 +1,6 @@
 # Mi primera practica con git
 
-Estoy aprendiendo control de versiones.
+Estoy desarrollando un sistema de inventario con Git.
 
 ## Tecnologias que estoy aprendiendo
 
