@@ -1,6 +1,6 @@
 # Mi primera practica con git
 
-Estoy desarrollando un sistema de inventario con Git.
+Estoy aprendiendo Git y desarrollando un sistema de inventario
 
 ## Tecnologias que estoy aprendiendo
 
