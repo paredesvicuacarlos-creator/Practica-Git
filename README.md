@@ -9,5 +9,3 @@ Estoy aprendiendo control de versiones.
 - Git
 - GitHub
 - Java Script
-
--- Practicando para deshacer cambios 
